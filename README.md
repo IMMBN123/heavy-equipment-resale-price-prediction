@@ -16,7 +16,7 @@ The goal was to build and compare regression models for heavy-equipment price pr
 
 ## Validation Result
 
-The final weighted ensemble achieved a **0.1950 validation RMSLE**.
+The final weighted ensemble achieved a **0.1950 validation RMSLE** and **0.19044 Public Leaderboard RMSLE**.
 
 | Model | Ensemble weight |
 |---|---:|
